@@ -5,7 +5,7 @@ Gamwo class is the main class, with this class you can generate a window with in
 
 How to use this class?
 ````py
-from Gamwo import *
+from gamwo import *
 
 window = Gamwo("My first window", 800, 600)
 ````
@@ -19,7 +19,7 @@ Obviusly `window` it's the name of your variable.
 
 Resulting code:
 ````py
-from Gamwo import * # Import gamwo framework
+from gamwo import * # Import gamwo framework
 
 window = Gamwo("My first window :D", 800, 600) # Create a window
 
