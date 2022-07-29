@@ -4,7 +4,7 @@ For now, you can draw a background color or an entity, in this page we'll learn 
 
 At the moment, we have this code:
 ```py
-from Gamwo import *
+from gamwo import *
 
 window = Gamwo("My first window! :D", 800, 600)
 
