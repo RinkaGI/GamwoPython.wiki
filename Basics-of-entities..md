@@ -19,7 +19,7 @@ This has more things, like top, left, right, bottom variable and more, remember 
 
 ## Example
 ```py
-from Gamwo import *
+from gamwo import *
 
 window = Gamwo()
 
