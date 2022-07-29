@@ -10,7 +10,7 @@ color (string or tuple): Color of line.
 
 ### Example
 ```py
-from Gamwo import *
+from gamwo import *
 
 window = Gamwo("Line test", 800, 600)
 
