@@ -30,8 +30,8 @@ def draw():
     box.show()
 
 @window.update
-def update():
-    box.x += 3
+def update(dt):
+    box.x += 3 * dt
 
 window.run()
 ```
