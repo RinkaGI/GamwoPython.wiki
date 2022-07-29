@@ -34,11 +34,11 @@ def draw():
     player.show()
 
 @window.update
-def update():
+def update(dt):
     if window.input.get_key_pressed(window.input.keys["UP"]):
-        player.y -= 7
+        player.y -= 250 * dt
     if window.input.get_key_pressed(window.input.keys["DOWN"]):
-        player.y += 7
+        player.y += 250 * dt
     
     if window.input.get_key_pressed(window.input.keys["LEFT"]):
         player.x -= 7
