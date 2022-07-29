@@ -23,7 +23,7 @@ Gamwo.input.keys["key"]
 
 ### Example:
 ```py
-from Gamwo import *
+from gamwo import *
 
 window = Gamwo()
 
