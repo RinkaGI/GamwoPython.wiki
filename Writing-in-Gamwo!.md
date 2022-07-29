@@ -26,6 +26,8 @@ Every text has the function: .show()
 ```py
 from gamwo import *
 
+
+
 game = Gamwo()
 
 text = Text(game, "Hello world!", "Arial", 50, 20, 20, "cyan")
@@ -36,3 +38,5 @@ def draw():
 
 game.run()
 ```
+## Result
+![image](https://user-images.githubusercontent.com/77236422/181843909-e17c077d-d7ca-428d-9ec4-2f4d4924b186.png)
